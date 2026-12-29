@@ -19,3 +19,19 @@ My journey of learning Data Structures and Algorithms using Java.
 - Build strong DSA fundamentals
 - Practice problem-solving consistently
 - Prepare for coding interviews
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/sidhantsingla0-gif/java-dsa-journey/tree/main/0076-minimum-window-substring/) | Hard |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/sidhantsingla0-gif/java-dsa-journey/tree/main/0076-minimum-window-substring/) | Hard |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/sidhantsingla0-gif/java-dsa-journey/tree/main/0076-minimum-window-substring/) | Hard |
+<!---LeetCode Topics End-->
